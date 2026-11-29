@@ -141,6 +141,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [EasySociable](https://easysociable.com/) - Agent skill that turns a prompt into a branded carousel for TikTok, Instagram and LinkedIn.
 
 ## Audio/Podcast Tools
+- [AI Voicer](https://aivoicer.org/) - Browser text-to-speech and live dictation are free with no account; AI voices, file transcription and voice cloning use credits.
 - [Jetscribe.ai](https://jetscribe.ai/) - Transform audio to text instantly
 - [Podletter](https://www.podletter.io/) - Transform Newsletters into Podcasts
 - [Scribba](https://scribba.online/) - Fast, accurate AI-powered transcriptions & subtitles
