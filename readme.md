@@ -85,6 +85,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [PlaceCall](https://voygr.tech/placecall/) - An AI agent that phones US businesses for you to book, ask or get a quote, then reports back with the outcome and transcript
 - [Meetini](https://meetini.net/) - Meeting and interview assistant for Apple Silicon Macs with local captions, transcripts, meeting notes, and metered AI assistance (paid).
 - [Cloud Alter Ego](https://cloudalterego.cafeboon.com) - Remote MCP connector that gives every AI chat your rules, profile and work history, stored as plain Markdown in your own cloud storage
+- [Whizi](https://whizi.io/) - GPT, Claude, Gemini, Grok and 280+ AI models in one app, with model switching mid-chat, image and video generation and chat with PDFs.
 
 ## Marketing/Branding  
 - [Shakespeare](https://www.shakespeare.ai/) - Revolutionizing marketing with AI precision
