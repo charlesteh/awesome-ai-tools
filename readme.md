@@ -190,6 +190,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [deed.page](https://deed.page) - Hosting for AI coding agents: an agent publishes the HTML it built with one HTTP PUT or the remote MCP server and gets back a public HTTPS link
 
 ## SEO/Marketing Tools 
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
 - [AltTextGeneratorAI](https://alttextgeneratorai.com/) - Enhance image SEO with AI
 - [Google Ads search terms review (Pipeyield)](https://github.com/Pipeyield/google-ads-search-terms-review) - Reviews a Google Ads search terms export, suggests negative keywords and checks them for literal conflicts with protected searches and the keywords you supply. Needs an assistant that can run Python 3.10+ on your computer. No Pipeyield account.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, Google Ads, and Meta Ads, connecting live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP
