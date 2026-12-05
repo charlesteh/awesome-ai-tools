@@ -125,6 +125,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [ChatFAI](https://chatfai.com/) - Chat with your favorite fictional characters
 - [TweetDetective](https://tweetdetective.com/) - Detect AI-generated text on Twitter
 - [SocialEcho](https://www.socialecho.net/) - Manage AI-assisted publishing, engagement, listening, and analytics across social networks
+- [ThreadFox](https://threadfox.vip) - Reddit outreach for Claude Code and Codex: reads each subreddit's rules, drafts posts and replies you approve, posts from your own Chrome and rechecks each post. $49 one-time, or done-for-you campaigns.
 - [Wavegrain](https://wavegrain.com/?utm_source=charlesteh-awesome-ai-tools) - Write and design TikTok slideshows and Instagram carousels from a brand's own photos, then schedule and post them
 
 ## Design Tools
@@ -189,6 +190,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [WrapFast](https://wrapfa.st/) - Launch AI Wrappers or any iOS apps quickly with boilerplate code
 - [deed.page](https://deed.page) - Hosting for AI coding agents: an agent publishes the HTML it built with one HTTP PUT or the remote MCP server and gets back a public HTTPS link
 - [ThreeNative Studio](https://threenative.com/studio/) - Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export; free trial, no card.
+- [Kliv](https://kliv.dev) - AI app builder: describe a web app in plain language and get a working app with database, sign-in, payments and hosting
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
