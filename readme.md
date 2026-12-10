@@ -70,6 +70,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Image26](https://gptimages26.com/) - Independent GPT Image 2.6 generator: prompt to still image, ~9-frame GIF or SVG logo; Flare (fast drafts) and Sunburst (consistent edits) modes; paid plans from $9.9/mo; not affiliated with OpenAI.
 - [TattooTryOn](https://tattootryon.app/) - Not sure about a design? Upload a photo of your forearm or back, drag the tattoo into place, and AI shows it healed in your skin. Placement preview is free.
 - [Nor Canvas](https://norcanvas.com/) - Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos; new accounts receive 100 welcome credits.
+- [BeatMV](https://beatmv.ai/) - AI music video generator that turns any song or MP3 into a beat-synced video
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
@@ -177,6 +178,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [SongSens.ai](https://songsens.ai/) - Global Beats, Local Lyrics
 - [TryMusic](https://trymusic.ai/) - Browser AI song generator that turns text or lyrics into full tracks (covers, extend, stems)
 - [Calligrapher.ai](https://www.calligrapher.ai/) - Generate realistic computer handwriting
+- [BeatMusic](https://beatmusic.ai/) - AI music generator that turns a mood, style or your lyrics into original songs with vocals
 
 ## Development Tools
 - [agent-qa](https://vostride.com) - Natural-language web and mobile QA through CLI/MCP, with persistent memidex memory, validated self-improvement and reviewable evidence.
