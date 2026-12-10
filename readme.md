@@ -88,6 +88,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Meetini](https://meetini.net/) - Meeting and interview assistant for Apple Silicon Macs with local captions, transcripts, meeting notes, and metered AI assistance (paid).
 - [Cloud Alter Ego](https://cloudalterego.cafeboon.com) - Remote MCP connector that gives every AI chat your rules, profile and work history, stored as plain Markdown in your own cloud storage
 - [Whizi](https://whizi.io/) - GPT, Claude, Gemini, Grok and 280+ AI models in one app, with model switching mid-chat, image and video generation and chat with PDFs.
+- [Orkas](https://orkas.ai/?source=gh_charlesteh) - MIT-licensed desktop AI workspace for macOS and Windows, with specialist agents for research, documents and slides around local project files and a choice of model provider.
 
 ## Marketing/Branding  
 - [Shakespeare](https://www.shakespeare.ai/) - Revolutionizing marketing with AI precision
