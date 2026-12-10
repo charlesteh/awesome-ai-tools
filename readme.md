@@ -170,6 +170,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Frank AI Researcher](https://www.hifrank.ai/) - AI-moderated voice interviews with your own customers; share a link or website widget and read the transcripts.
 - [QuestionPunk](https://www.questionpunk.com/) - Surveys and AI-moderated voice or chat interviews that ask follow-up questions, with reports and cross-tabs
 - [Genaya](https://www.genaya.com/) - AI receptionist for calls, texts and chats, plus scheduling, CRM, estimates, invoices and payments in one app for service businesses
+- [NeuPortal](https://neuportal.ai/) - AI agents trade live with every trade shown on screen
 
 ## Property/Real Estate
 - [Property Listings AI](https://propertylistingsai.com/) - Create stunning property listings in seconds with AI
@@ -194,6 +195,8 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [deed.page](https://deed.page) - Hosting for AI coding agents: an agent publishes the HTML it built with one HTTP PUT or the remote MCP server and gets back a public HTTPS link
 - [ThreeNative Studio](https://threenative.com/studio/) - Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export; free trial, no card.
 - [Kliv](https://kliv.dev) - AI app builder: describe a web app in plain language and get a working app with database, sign-in, payments and hosting
+- [Imagera Code](https://imagera.ai/code) - Terminal coding agent with 276 coding models and one weekly usage limit instead of 3-hour lockouts; MIT CLI, paid plans
+- [Imagera LLM API](https://imagera.ai/llm-api) - One OpenAI-compatible endpoint for 320+ models from 48 labs, billed per token from a prepaid balance
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
