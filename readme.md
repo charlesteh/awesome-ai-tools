@@ -70,6 +70,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [TattooTryOn](https://tattootryon.app/) - Not sure about a design? Upload a photo of your forearm or back, drag the tattoo into place, and AI shows it healed in your skin. Placement preview is free.
 - [Nor Canvas](https://norcanvas.com/) - Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos; new accounts receive 100 welcome credits.
 - [BeatMV](https://beatmv.ai/) - AI music video generator that turns any song or MP3 into a beat-synced video
+- [Vidmoat](https://www.vidmoat.com/) - Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, render MP4; free plan, paid from $19/mo
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
