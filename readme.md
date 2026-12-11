@@ -56,7 +56,6 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [GPT Image 2](https://gptimage2.asia/) - Generate and edit production-ready AI images for marketing, ecommerce, social media, and branded content
 - [Vidney](https://vidney.ai/) - Browser workspace for text and photo based video generation, pet effects and family photo editing.
 - [Cyanvid](https://cyanvid.com/?utm_source=github-charlesteh-awesome-ai-tools&utm_medium=directory&utm_campaign=backlinks) - AI video generator from text or images with credit quotes.
-- [Barz Studio](https://barzvideo.com/?utm_source=github-charlesteh-awesome-ai-tools&utm_medium=directory&utm_campaign=backlinks) - Free browser rap lyric video maker (bring your own track).
 - [EasyRap](https://easyrapvideo.com/) - One or two photos to a 5, 10 or 15-second rap music video; paid credits, no free rendered trial.
 - [APT Video AI](https://aptvideoai.app) - Two photos → APT-style pink-studio duo video; no prompt needed; paid one-time credit packs; fan-made, unofficial
 - [Bulin 47 AI](https://bulin47videoai.app/) - One front-facing photo into the viral Bulin 47 freestyle template clip with audio; portrait or landscape MP4; paid one-time packs from $9.90, no subscription.
@@ -171,7 +170,6 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Frank AI Researcher](https://www.hifrank.ai/) - AI-moderated voice interviews with your own customers; share a link or website widget and read the transcripts.
 - [QuestionPunk](https://www.questionpunk.com/) - Surveys and AI-moderated voice or chat interviews that ask follow-up questions, with reports and cross-tabs
 - [Genaya](https://www.genaya.com/) - AI receptionist for calls, texts and chats, plus scheduling, CRM, estimates, invoices and payments in one app for service businesses
-- [NeuPortal](https://neuportal.ai/) - AI agents trade live with every trade shown on screen
 
 ## Property/Real Estate
 - [Property Listings AI](https://propertylistingsai.com/) - Create stunning property listings in seconds with AI
