@@ -207,6 +207,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Uptrends.ai](https://www.uptrends.ai/) - Never miss market-moving news again
 - [Vaneform](https://vaneform.com/) - Free website traffic checker: monthly visits, trends, sources, and growth leaderboards
 - [Sprites](https://www.sprites.ai) - AI marketing agent that runs your ads and SEO across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, with every change approved by you; paid.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Answers questions about connected ad and analytics data, including how spend and acquisition costs differ by channel.
 
 ## Utilities
 - [BankStatementConverter](https://bankstmtconverter.com/) - Transform Bank Statements to Excel, CSV  
