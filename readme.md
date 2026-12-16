@@ -201,6 +201,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Imagera Code](https://imagera.ai/code) - Terminal coding agent with 276 coding models and one weekly usage limit instead of 3-hour lockouts; MIT CLI, paid plans
 - [Imagera LLM API](https://imagera.ai/llm-api) - One OpenAI-compatible endpoint for 320+ models from 48 labs, billed per token from a prepaid balance
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Local stdio MCP server for Solana token facts (price, liquidity, mint and freeze authority, holder concentration, RugCheck score) and 50 decoded Solana error hints; MIT, no API key or wallet.
+- [Aident Loadout](https://aident.ai/) - Remote MCP server, CLI and Skill that lets AI agents and MCP clients use the apps a user connects once, plus 400+ expert-built Skills; credentials stay in Aident Vault and every action is logged in Audit.
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
