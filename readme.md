@@ -72,6 +72,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Nor Canvas](https://norcanvas.com/) - Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos; new accounts receive 100 welcome credits.
 - [BeatMV](https://beatmv.ai/) - AI music video generator that turns any song or MP3 into a beat-synced video
 - [Vidmoat](https://www.vidmoat.com/) - Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, render MP4; free plan, paid from $19/mo
+- [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, AI video/image editor) with a free tier and developer API.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
