@@ -185,6 +185,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [BeatMusic](https://beatmusic.ai/) - AI music generator that turns a mood, style or your lyrics into original songs with vocals
 - [Mubert](https://mubert.ai/) - AI Music Generator for royalty-free tracks from a text prompt
 - [VocalMe](https://vocalme.app/) - AI Music Generator that turns a prompt or your lyrics into full songs with vocals
+- [TinyMusic](https://tinymusic.ai) - Free-to-start AI song generator that turns prompts or lyrics into full songs with vocals or instrumentals, with an AI music agent and MP3/WAV downloads.
 
 ## Development Tools
 - [agent-qa](https://vostride.com) - Natural-language web and mobile QA through CLI/MCP, with persistent memidex memory, validated self-improvement and reviewable evidence.
