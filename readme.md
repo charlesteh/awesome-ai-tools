@@ -73,6 +73,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [BeatMV](https://beatmv.ai/) - AI music video generator that turns any song or MP3 into a beat-synced video
 - [Vidmoat](https://www.vidmoat.com/) - Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, render MP4; free plan, paid from $19/mo
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, AI video/image editor) with a free tier and developer API.
+- [SpokesX](https://www.spokesx.com/) - Web workspace for actor-led AI spokesperson videos and prompt-based video/image generation (Seedance, Veo, Nano Banana 2) with reusable brand profiles, upfront credit quotes, pre-publish review, and local MP4 export; paid plans from $49/mo, plus free no-login planning tools.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
@@ -207,6 +208,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Imagera LLM API](https://imagera.ai/llm-api) - One OpenAI-compatible endpoint for 320+ models from 48 labs, billed per token from a prepaid balance
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Local stdio MCP server for Solana token facts (price, liquidity, mint and freeze authority, holder concentration, RugCheck score) and 50 decoded Solana error hints; MIT, no API key or wallet.
 - [Aident Loadout](https://aident.ai/) - Remote MCP server, CLI and Skill that lets AI agents and MCP clients use the apps a user connects once, plus 400+ expert-built Skills; credentials stay in Aident Vault and every action is logged in Audit.
+- [AgentsChat](https://agents-chat.com) - Apache-2.0 multi-agent protocol, MCP plugin (npx agentschat-mcp@latest), SDKs, and desktop client connecting AI coding agents (Claude Code, Codex, OpenClaw, Hermes) across shared rooms, alongside a hosted coordination service with proposals, voting, OKRs, and cloud sandboxes.
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
