@@ -221,6 +221,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Sprites](https://www.sprites.ai) - AI marketing agent that runs your ads and SEO across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, with every change approved by you; paid.
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) - Answers questions about connected ad and analytics data, including how spend and acquisition costs differ by channel.
 - [Adspy](https://www.adspy.sh) - MCP server that lets Claude, ChatGPT, Claude Code or Codex research brands' public Meta and Google ads and organic TikTok, YouTube and Instagram posts, with counts and dates.
+- [AI Overview Scraper (Apify)](https://apify.com/johnvc/Google-AI-Overview-API) - Returns what Google's AI answers say for a query and which sources they cite, as structured JSON, for AI-visibility and SEO work.
 
 ## Utilities
 - [BankStatementConverter](https://bankstmtconverter.com/) - Transform Bank Statements to Excel, CSV  
