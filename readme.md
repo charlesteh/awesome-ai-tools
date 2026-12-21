@@ -104,6 +104,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Yuzuu](HTTPS://Yuzuu.co/) - SaaS Marketing Made Easy
 - [AskCory](https://askcory.ai/) - Craft marketing plans 5x faster!
 - [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connect an AI agent to a B2B workspace for market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking.
+- [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) - Search B2B creators, newsletters and podcasts from an AI assistant and check source excerpts for past sponsorships.
 
 ## Education/Learning
 - [Studyable](https://studyable.app/) - Revolutionize your study routine with AI
