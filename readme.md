@@ -76,6 +76,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, AI video/image editor) with a free tier and developer API.
 - [SpokesX](https://www.spokesx.com/) - Web workspace for actor-led AI spokesperson videos and prompt-based video/image generation (Seedance, Veo, Nano Banana 2) with reusable brand profiles, upfront credit quotes, pre-publish review, and local MP4 export; paid plans from $49/mo, plus free no-login planning tools.
 - [Wizmade](https://wizmade.si/) - Unified multimodal AI studio for image, video, and audio creation with upfront credit quotes and free no-login Image to Prompt; 60 free welcome credits, plans from 12 USD/month
+- [Nexior](https://github.com/AceDataCloud/Nexior) - MIT-licensed web and desktop workspace for organizing images and video drafts, with self-hosting options and metered AI generation.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
