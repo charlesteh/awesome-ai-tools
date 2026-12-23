@@ -23,6 +23,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [ReadHandwriting](https://readhandwriting.com/) - Batch handwriting-to-Word (.docx) converter for 10–100 page manuscripts, cursive letters, and scanned PDFs with `[unclear]` flagging and 24h edge deletion; 1 free preview/day, $9.90 per 100 pages pay-once.
 
 ## Visual AI (Image/Video Generation, Editing)
+- [CreoMuse](https://creomuse.com/) - AI creative platform for Reels, YouTube Shorts, personalized comics, children's books, photo restoration, and photo animation.
 - [ReelAI](https://tryreelai.com/) - Create short AI videos from photos using preset effects; paid.
 - [artgen](https://artgen.net/en/tools/image-to-pixel-art) - AI art + photo to pixel art, ASCII & risograph
 - [Ideoy](https://ideoy.ai) - Remake this week's viral meme videos from one selfie (AI image-to-video, 9:16, freemium).
