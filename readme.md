@@ -104,6 +104,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Yuzuu](HTTPS://Yuzuu.co/) - SaaS Marketing Made Easy
 - [AskCory](https://askcory.ai/) - Craft marketing plans 5x faster!
 - [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connect an AI agent to a B2B workspace for market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking.
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), 2-way Attio/HubSpot sync, and hosted MCP.
 
 ## Education/Learning
 - [Studyable](https://studyable.app/) - Revolutionize your study routine with AI
