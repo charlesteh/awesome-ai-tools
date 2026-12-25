@@ -182,6 +182,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Frank AI Researcher](https://www.hifrank.ai/) - AI-moderated voice interviews with your own customers; share a link or website widget and read the transcripts.
 - [QuestionPunk](https://www.questionpunk.com/) - Surveys and AI-moderated voice or chat interviews that ask follow-up questions, with reports and cross-tabs
 - [Genaya](https://www.genaya.com/) - AI receptionist for calls, texts and chats, plus scheduling, CRM, estimates, invoices and payments in one app for service businesses
+- [Grok Cards](https://allaiforms.com/grok-cards/) - Ready-to-paste AI task cards for small-business jobs like missed-call text-back and payment reminders, from $0.99.
 
 ## Property/Real Estate
 - [Property Listings AI](https://propertylistingsai.com/) - Create stunning property listings in seconds with AI
