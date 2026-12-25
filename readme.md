@@ -76,6 +76,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform (image-to-video, lip sync, AI video/image editor) with a free tier and developer API.
 - [SpokesX](https://www.spokesx.com/) - Web workspace for actor-led AI spokesperson videos and prompt-based video/image generation (Seedance, Veo, Nano Banana 2) with reusable brand profiles, upfront credit quotes, pre-publish review, and local MP4 export; paid plans from $49/mo, plus free no-login planning tools.
 - [Wizmade](https://wizmade.si/) - Unified multimodal AI studio for image, video, and audio creation with upfront credit quotes and free no-login Image to Prompt; 60 free welcome credits, plans from 12 USD/month
+- [Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp) - Free remote MCP server (no account or API key) that technically checks profile and job-application photos for resolution, aspect ratio, brightness, contrast and sharpness and returns a score, tips and crop recommendations.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
@@ -104,6 +105,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Yuzuu](HTTPS://Yuzuu.co/) - SaaS Marketing Made Easy
 - [AskCory](https://askcory.ai/) - Craft marketing plans 5x faster!
 - [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connect an AI agent to a B2B workspace for market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking.
+- [Car Listing Check](https://github.com/TRW123123/car-listing-check-mcp) - Free remote MCP server (no account or API key) that checks used-car listing text and photo metadata for completeness and presentation and returns a 0-100 score with concrete fixes.
 
 ## Education/Learning
 - [Studyable](https://studyable.app/) - Revolutionize your study routine with AI
