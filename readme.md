@@ -79,6 +79,8 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Wizmade](https://wizmade.si/) - Unified multimodal AI studio for image, video, and audio creation with upfront credit quotes and free no-login Image to Prompt; 60 free welcome credits, plans from 12 USD/month
 - [Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp) - Free remote MCP server (no account or API key) that technically checks profile and job-application photos for resolution, aspect ratio, brightness, contrast and sharpness and returns a score, tips and crop recommendations.
 - [Nexior](https://github.com/AceDataCloud/Nexior) - MIT-licensed web and desktop workspace for organizing images and video drafts, with self-hosting options and metered AI generation.
+- [AICar Video](https://aicarvideo.com) - Turns a car dealer's listing photos into a roughly 20-second vertical video for the listing and social posts; first sample free with watermark.
+- [Profilfoto KI](https://www.profilfoto-ki.de) - Creates professional profile and job-application photos from a selfie for German applications, LinkedIn and business profiles; first photo free.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
@@ -132,6 +134,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Letterfy](https://letterfy.co/) - AI Cover Letter Generator
 - [CVFormatter](https://cvformatter.co/) - Streamline resume formatting effortlessly for headhunters  
 - [CookLLM](https://cookllm.com/en/jobs/match) - An AI job matcher that emails you new roles that fit
+- [KI-Lebenslauf](https://ki-lebenslauf.de) - Drafts a German job application from an existing CV, with each sentence linked to the place in the CV it is based on; first application free, then one-time payment.
 
 ## Travel/Itinerary Planning
 - [Let's Trip](https://letstrip.ai/) - Crafting personalized travel itineraries
