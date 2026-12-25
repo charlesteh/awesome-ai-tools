@@ -78,6 +78,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [SpokesX](https://www.spokesx.com/) - Web workspace for actor-led AI spokesperson videos and prompt-based video/image generation (Seedance, Veo, Nano Banana 2) with reusable brand profiles, upfront credit quotes, pre-publish review, and local MP4 export; paid plans from $49/mo, plus free no-login planning tools.
 - [Wizmade](https://wizmade.si/) - Unified multimodal AI studio for image, video, and audio creation with upfront credit quotes and free no-login Image to Prompt; 60 free welcome credits, plans from 12 USD/month
 - [Headshot Photo Check](https://github.com/TRW123123/bewerbungsfoto-check-mcp) - Free remote MCP server (no account or API key) that technically checks profile and job-application photos for resolution, aspect ratio, brightness, contrast and sharpness and returns a score, tips and crop recommendations.
+- [Nexior](https://github.com/AceDataCloud/Nexior) - MIT-licensed web and desktop workspace for organizing images and video drafts, with self-hosting options and metered AI generation.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
@@ -107,6 +108,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [AskCory](https://askcory.ai/) - Craft marketing plans 5x faster!
 - [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connect an AI agent to a B2B workspace for market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking.
 - [Car Listing Check](https://github.com/TRW123123/car-listing-check-mcp) - Free remote MCP server (no account or API key) that checks used-car listing text and photo metadata for completeness and presentation and returns a 0-100 score with concrete fixes.
+- [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) - Search B2B creators, newsletters and podcasts from an AI assistant and check source excerpts for past sponsorships.
 
 ## Education/Learning
 - [Studyable](https://studyable.app/) - Revolutionize your study routine with AI
@@ -217,6 +219,8 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Aident Loadout](https://aident.ai/) - Remote MCP server, CLI and Skill that lets AI agents and MCP clients use the apps a user connects once, plus 400+ expert-built Skills; credentials stay in Aident Vault and every action is logged in Audit.
 - [AgentsChat](https://agents-chat.com) - Apache-2.0 multi-agent protocol, MCP plugin (npx agentschat-mcp@latest), SDKs, and desktop client connecting AI coding agents (Claude Code, Codex, OpenClaw, Hermes) across shared rooms, alongside a hosted coordination service with proposals, voting, OKRs, and cloud sandboxes.
 - [AI Fusion One](https://theaiworldnetwork.com) - Pay-per-call data, verification and public-data API and remote MCP server for AI agents, with 3 free trial calls a day.
+- [All AI Data API](https://allai-api.allaihq.workers.dev/) - REST API and remote MCP server that builds invoices, filled PDF forms, Word documents, QR codes and calculator results for AI agents, with prepaid credits and free daily trial calls.
+- [Seele AI](https://www.seeles.ai/) - Describe game rules, edit the generated level and share a playable web build.
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
