@@ -241,6 +241,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [ScreenshotMagic](https://www.screenshotmagic.com/) - Automatically rename MacOS images with AI
 - [SOP Generator](https://sop.admitschool.com/) - Powerful, free SOP generator creates SOPs in seconds
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery of interactive HTML artifacts made by people and AI assistants, with a remote MCP server
+- [Shuka Planet](https://shukaplanet.com/en/) - Free AI subscription price comparison (ChatGPT Plus / Claude / Gemini listings by delivery type and warranty, with sample size and update time) plus open price data, API price lookup and a cost calculator; no signup
 
 ## Security/Monitoring  
 - [NSFW JS](https://nsfwjs.com/) - Client-side indecent content detection
