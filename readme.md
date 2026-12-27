@@ -105,6 +105,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free multilingual clinical & nutrition reference with 5 installable SKILL.md agent skills, a zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 16 browser-private clinical calculators.
 - [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [HearYou Voice](https://gethearyou.com/) - 100% offline voice dictation for Windows 10/11: hold or double-tap Ctrl+Win in any app, speak in English or Hebrew (including mixed), and the text is typed at the cursor. Free trial, then $29 one-time.
+- [Notchi](https://notch.website) - Local-first personal AI for Mac (macOS 14+) that brings chat, web search, and connected apps into one conversation, supporting both managed models and BYOK. Download and claim by Dec 31, 2026 to keep it free forever; afterwards $19 one-time with a 7-day trial.
 
 ## Marketing/Branding  
 - [Shakespeare](https://www.shakespeare.ai/) - Revolutionizing marketing with AI precision
