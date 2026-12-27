@@ -225,6 +225,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [AI Fusion One](https://theaiworldnetwork.com) - Pay-per-call data, verification and public-data API and remote MCP server for AI agents, with 3 free trial calls a day.
 - [All AI Data API](https://allai-api.allaihq.workers.dev/) - REST API and remote MCP server that builds invoices, filled PDF forms, Word documents, QR codes and calculator results for AI agents, with prepaid credits and free daily trial calls.
 - [Seele AI](https://www.seeles.ai/) - Describe game rules, edit the generated level and share a playable web build.
+- [Outrun](https://outrun.to/) - Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models, at published per-model prices
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
