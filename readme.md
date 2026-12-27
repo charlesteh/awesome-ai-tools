@@ -148,6 +148,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [TweetDetective](https://tweetdetective.com/) - Detect AI-generated text on Twitter
 - [SocialEcho](https://www.socialecho.net/) - Manage AI-assisted publishing, engagement, listening, and analytics across social networks
 - [Wavegrain](https://wavegrain.com/?utm_source=charlesteh-awesome-ai-tools) - Write and design TikTok slideshows and Instagram carousels from a brand's own photos, then schedule and post them
+- [Warmr](https://warmr.pt-pro.ch/en/) - Plan and publish Instagram, TikTok, LinkedIn, and YouTube Shorts posts with AI captions, or from Claude and ChatGPT; free plan available
 
 ## Design Tools
 - [TeslaWraps](https://teslawraps.design) - Browser Tesla Paint Shop wrap designer; core editing free, optional AI
