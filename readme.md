@@ -194,6 +194,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Genaya](https://www.genaya.com/) - AI receptionist for calls, texts and chats, plus scheduling, CRM, estimates, invoices and payments in one app for service businesses
 - [Grok Cards](https://allaiforms.com/grok-cards/) - Ready-to-paste AI task cards for small-business jobs like missed-call text-back and payment reminders, from $0.99.
 - [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) - Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, with instructions to paste into Claude, ChatGPT or Copilot. No sign-up.
+- [CorpusIQ](https://www.corpusiq.io/) - Hosted MCP server that connects 40+ business systems (Stripe, Shopify, QuickBooks, HubSpot, GA4, Klaviyo) to ChatGPT, Claude and Perplexity with read-only, source-cited answers
 
 ## Property/Real Estate
 - [Property Listings AI](https://propertylistingsai.com/) - Create stunning property listings in seconds with AI
