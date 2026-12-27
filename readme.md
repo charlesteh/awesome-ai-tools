@@ -25,6 +25,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 ## Visual AI (Image/Video Generation, Editing)
 - [CreoMuse](https://creomuse.com/) - AI creative platform for Reels, YouTube Shorts, personalized comics, children's books, photo restoration, and photo animation.
 - [ReelAI](https://tryreelai.com/) - Create short AI videos from photos using preset effects; paid.
+- [ReelAd](https://reelad.app) - AI video ad generator for ecommerce sellers; one product photo to a finished video ad for TikTok Shop, Shopify and Amazon, pay per video.
 - [artgen](https://artgen.net/en/tools/image-to-pixel-art) - AI art + photo to pixel art, ASCII & risograph
 - [Ideoy](https://ideoy.ai) - Remake this week's viral meme videos from one selfie (AI image-to-video, 9:16, freemium).
 - [KDA Firestarter AI Dance](https://kdafirestarterai.dev) - One photo → 13s widescreen solo AI dance; paid from $7.99; unofficial
