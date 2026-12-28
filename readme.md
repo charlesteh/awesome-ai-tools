@@ -84,6 +84,8 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Profilfoto KI](https://www.profilfoto-ki.de) - Creates professional profile and job-application photos from a selfie for German applications, LinkedIn and business profiles; first photo free.
 - [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into short AI duo videos for friends, couples and pets; one-time paid generation, with a limited conditional trial.
 
+- [TALA by Lille](https://tala-by-lille.pages.dev) - Directed AI animation service for music videos, adverts, series scenes and social clips; script and total price approved before generation, free watermarked taste first, paid finish $1-$30 total shown first; enquiries/waitlist open, AI use disclosed.
+
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
 - [Novastart](https://novastart.com/) - Infinite canvas workspace for apps, shared canvases, and AI agents; free plan available.
