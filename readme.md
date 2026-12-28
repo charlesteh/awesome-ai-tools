@@ -126,6 +126,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [SummarizAI](https://summarizai.ink) - Summaries, chapters, chat and flashcards for YouTube lectures, right on the watch page
 - [Watch YouTube Highlights](https://funcove.dev/watchhighlights/) - Review captioned YouTube lectures through selected original passages and text summaries; Chrome/Firefox, freemium.
 - [Vedic Astrology Chart](https://vedicastrologychart.net) - Free sidereal Vedic birth charts with AI-assisted interpretations of houses, nakshatras, dashas and divisional charts
+- [高斯课堂（ai-teacher.me）](https://ai-teacher.me/) - Interactive 1-on-1 AI tutor for junior-high geometry, with synchronized voice explanation, whiteboard steps, and dynamic diagrams.
 
 ## Resume/Job Assistance
 - [JobEmerge](https://www.jobemerge.work/) - Job-fit checks, resume editing and translation, cover letters, text-based mock interviews, and application tracking
