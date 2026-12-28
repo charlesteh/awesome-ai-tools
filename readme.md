@@ -236,8 +236,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Outrun](https://outrun.to/) - Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models, at published per-model prices
 - [PageFacet](https://pagefacet.dev/) - Web rendering API and MCP server returning screenshots, clean Markdown, computed CSS design tokens, and site diagnostics from any URL; 5 free no-signup web tools plus non-expiring pay-as-you-go credits and x402.
 
-- [claude-kk](https://github.com/kk43994/claude-kk) - One-click desktop setup client for Claude Code: installs and configures the Claude Code environment so new users can sign in and start building without manual setup. MIT licensed.
-
+- [claude-kk](https://github.com/kk43994/claude-kk) - One-click desktop setup client for Claude Code: installs and configures the Claude Code environment so new users can sign in with their own Claude account and start building without manual setup. MIT licensed.
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
 - [AltTextGeneratorAI](https://alttextgeneratorai.com/) - Enhance image SEO with AI
