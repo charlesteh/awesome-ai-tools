@@ -188,7 +188,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Loman AI](https://loman.ai/) - 24/7 AI Sales and Support Agent
 - [Pulse](https://pulsecorp.co) - AI-moderated customer interviews for market research
 - [FindAIforWork](https://findaiforwork.com) - Discover AI tools by work scenario, with read-only MCP search and comparison
-- [IPtorch](https://iptorch.com/) - Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US (1976+) and EP (Dec 1978+) patents, with free text search and a public remote MCP connector.
+- [IPtorch](https://iptorch.com/) - Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 6.2M+ US (1976+) and EP (Dec 1978+) patents, with free text search and a public remote MCP connector.
 - [DisconfirmAI](https://disconfirmai.com/en) - AI investment research platform that looks for disconfirming evidence before you gain conviction
 - [EarlyLore](https://earlylore.com/) - Validate product ideas against real competitors, demand, and entry angles
 - [Frank AI Researcher](https://www.hifrank.ai/) - AI-moderated voice interviews with your own customers; share a link or website widget and read the transcripts.
