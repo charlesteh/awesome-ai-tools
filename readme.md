@@ -225,6 +225,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [deed.page](https://deed.page) - Hosting for AI coding agents: an agent publishes the HTML it built with one HTTP PUT or the remote MCP server and gets back a public HTTPS link
 - [ThreeNative Studio](https://threenative.com/studio/) - Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export; free trial, no card.
 - [Kliv](https://kliv.dev) - AI app builder: describe a web app in plain language and get a working app with database, sign-in, payments and hosting
+- [Krut AI](https://krut.ai/) - AI app builder: describe a web app in plain English and it builds a Next.js app with sign-in and PostgreSQL, then hosts it on your own domain; free plan and paid plans
 - [Imagera Code](https://imagera.ai/code) - Terminal coding agent with 276 coding models and one weekly usage limit instead of 3-hour lockouts; MIT CLI, paid plans
 - [Imagera LLM API](https://imagera.ai/llm-api) - One OpenAI-compatible endpoint for 320+ models from 48 labs, billed per token from a prepaid balance
 - [AutoCat Scan](https://github.com/ij8055563-wq/Autocat-mec) - Local stdio MCP server for Solana token facts (price, liquidity, mint and freeze authority, holder concentration, RugCheck score) and 50 decoded Solana error hints; MIT, no API key or wallet.
