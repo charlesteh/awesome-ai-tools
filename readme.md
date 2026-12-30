@@ -83,6 +83,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [AICar Video](https://aicarvideo.com) - Turns a car dealer's listing photos into a roughly 20-second vertical video for the listing and social posts; first sample free with watermark.
 - [Profilfoto KI](https://www.profilfoto-ki.de) - Creates professional profile and job-application photos from a selfie for German applications, LinkedIn and business profiles; first photo free.
 - [LobbyClip](https://www.lobbyclip.com/) - Turn two photos into short AI duo videos for friends, couples and pets; one-time paid generation, with a limited conditional trial.
+- [FastFaceSwap](https://fastfaceswap.live/) - Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs; works in the browser or as a virtual camera in Zoom, Discord and OBS. 60-second free trial, then paid credits.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
