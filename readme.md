@@ -116,6 +116,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connect an AI agent to a B2B workspace for market monitoring, approved LinkedIn scheduling, prospect scoring, and opportunity tracking.
 - [Car Listing Check](https://github.com/TRW123123/car-listing-check-mcp) - Free remote MCP server (no account or API key) that checks used-car listing text and photo metadata for completeness and presentation and returns a 0-100 score with concrete fixes.
 - [B2B Influencers MCP](https://b2binfluencer.marketing/for-agents/) - Search B2B creators, newsletters and podcasts from an AI assistant and check source excerpts for past sponsorships.
+- [Airscale](https://airscale.io) - Build targeted prospect lists, find verified emails and phone numbers, and enrich your leads with Airscale's 30+ data providers and AI research tools. Includes an API and a remote MCP server with 45 tools; 14-day free trial, plans from $49/mo.
 
 ## Education/Learning
 - [Studyable](https://studyable.app/) - Revolutionize your study routine with AI
