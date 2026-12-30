@@ -153,7 +153,6 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [SocialEcho](https://www.socialecho.net/) - Manage AI-assisted publishing, engagement, listening, and analytics across social networks
 - [Wavegrain](https://wavegrain.com/?utm_source=charlesteh-awesome-ai-tools) - Write and design TikTok slideshows and Instagram carousels from a brand's own photos, then schedule and post them
 - [Warmr](https://warmr.pt-pro.ch/en/) - Plan and publish Instagram, TikTok, LinkedIn, and YouTube Shorts posts with AI captions, or from Claude and ChatGPT; free plan available
-- [BulkPublish](https://www.bulkpublish.com) - Schedule and publish posts to 15 social networks, manage the content calendar, media, inbox and analytics, or from an AI assistant through its hosted MCP server
 - [SocialScrape](https://socialscrape.dev) - Ask Claude or another MCP client about posts, comments, profiles, ads and video transcripts from 29 social platforms; paid, with 100 free credits.
 
 ## Design Tools
