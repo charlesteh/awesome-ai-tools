@@ -190,7 +190,6 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Kastro](https://kastro.chat/) - Allocate 20% of your energy to handle 80% of your support
 - [Loman AI](https://loman.ai/) - 24/7 AI Sales and Support Agent
 - [Pulse](https://pulsecorp.co) - AI-moderated customer interviews for market research
-- [FindAIforWork](https://findaiforwork.com) - Discover AI tools by work scenario, with read-only MCP search and comparison
 - [IPtorch](https://iptorch.com/) - Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 6.2M+ US (1976+) and EP (Dec 1978+) patents, with free text search and a public remote MCP connector.
 - [DisconfirmAI](https://disconfirmai.com/en) - AI investment research platform that looks for disconfirming evidence before you gain conviction
 - [EarlyLore](https://earlylore.com/) - Validate product ideas against real competitors, demand, and entry angles
@@ -240,6 +239,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Outrun](https://outrun.to/) - Prepaid OpenAI-compatible AI API with one key for 100+ text, image, video and speech models, at published per-model prices
 - [PageFacet](https://pagefacet.dev/) - Web rendering API and MCP server returning screenshots, clean Markdown, computed CSS design tokens, and site diagnostics from any URL; 5 free no-signup web tools plus non-expiring pay-as-you-go credits and x402.
 - [TranscriptFeed](https://transcriptfeed.com/) - YouTube Transcript API and remote Streamable HTTP MCP server (`io.github.transcriptfeed/transcriptfeed-mcp`, 9 read-only tools) returning JSON, Markdown, SRT, text, and chapter-aware RAG chunks, with a Dify Marketplace plugin and n8n node; 100 free trial credits (90 days, no card) and non-expiring pay-as-you-go packs.
+- [claude-kk](https://github.com/kk43994/claude-kk) - One-click desktop setup client for Claude Code: installs and configures the Claude Code environment so new users can sign in with their own Claude account and start building without manual setup. MIT licensed.
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
@@ -256,7 +256,6 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 
 ## Utilities
 - [BankStatementConverter](https://bankstmtconverter.com/) - Transform Bank Statements to Excel, CSV  
-- [MeetNewAI](https://meetnewai.com/) - Free bilingual directory of AI tools, AI games, and MCP servers by job-to-be-done
 - [ScreenshotMagic](https://www.screenshotmagic.com/) - Automatically rename MacOS images with AI
 - [SOP Generator](https://sop.admitschool.com/) - Powerful, free SOP generator creates SOPs in seconds
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery of interactive HTML artifacts made by people and AI assistants, with a remote MCP server
