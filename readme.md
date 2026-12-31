@@ -12,6 +12,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 
 
 ## Content Creation/Writing
+- [Rookzo](https://rookzo.com) - SEO, social and ads for Claude and ChatGPT, from weekly tasks and draft posts to live publishing and measurement. Freemium.
 - [Boostrbot](https://boostrbot.com/) - All-in-one platform to generate AI content
 - [TL;DR AI](https://tldrai.com/) - Summarize any text effortlessly  
 - [Best Man Pro](https://www.bestmanpro.com/) - Craft heartfelt speeches in minutes
@@ -180,6 +181,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Podcast Chatbot Generator](https://www.botcastai.com/freepodcastchatbotgenerator/) - Turn podcasts into interactive conversations
 
 ## Business/Workflow  
+- [ValuEdge](https://valuedge.app) - MCP fair value screening, dividends and portfolio tools, with a public free tier. Freemium.
 - [Notsly](https://www.notsly.com/) - Summarize notes into actionable items
 - [WrapFast](https://wrapfa.st/) - Launch AI Wrappers or any iOS apps quickly with boilerplate code
 - [RebeccAi](https://rebecc.ai/) - Turn ideas into reality with AI
