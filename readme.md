@@ -263,5 +263,6 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [SOP Generator](https://sop.admitschool.com/) - Powerful, free SOP generator creates SOPs in seconds
 - [ArtiGram](https://artigram.cafeboon.com) - Free gallery of interactive HTML artifacts made by people and AI assistants, with a remote MCP server
 
-## Security/Monitoring  
+## Security/Monitoring
+- [SecLynx](https://seclynx.com) - Automated cybersecurity SaaS for small businesses that monitors websites, email, domains and applications, flags code changes and prepares vulnerability fixes as pull requests. Freemium.  
 - [NSFW JS](https://nsfwjs.com/) - Client-side indecent content detection
