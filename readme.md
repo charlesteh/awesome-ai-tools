@@ -145,6 +145,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 
 ## Travel/Itinerary Planning
 - [Let's Trip](https://letstrip.ai/) - Crafting personalized travel itineraries
+- [Google Flights Scraper (Apify)](https://apify.com/johnvc/google-flights-data-scraper-flight-and-price-search) - Gives AI travel agents live Google Flights prices, airlines and stops as JSON, over an API or MCP
 
 ## Social Media Tools
 - [XPen](https://xpen.ai/) - Streamline your Twitter publishing
