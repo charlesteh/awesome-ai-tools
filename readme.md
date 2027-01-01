@@ -243,6 +243,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [PageFacet](https://pagefacet.dev/) - Web rendering API and MCP server returning screenshots, clean Markdown, computed CSS design tokens, and site diagnostics from any URL; 5 free no-signup web tools plus non-expiring pay-as-you-go credits and x402.
 - [TranscriptFeed](https://transcriptfeed.com/) - YouTube Transcript API and remote Streamable HTTP MCP server (`io.github.transcriptfeed/transcriptfeed-mcp`, 9 read-only tools) returning JSON, Markdown, SRT, text, and chapter-aware RAG chunks, with a Dify Marketplace plugin and n8n node; 100 free trial credits (90 days, no card) and non-expiring pay-as-you-go packs.
 - [claude-kk](https://github.com/kk43994/claude-kk) - One-click desktop setup client for Claude Code: installs and configures the Claude Code environment so new users can sign in with their own Claude account and start building without manual setup. MIT licensed.
+- [DSH Explore](https://dshapp.ai/templates?lang=en) - Pairs prompts for interactive web projects with playable examples and a test for each prototype.
 
 ## SEO/Marketing Tools 
 - [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
