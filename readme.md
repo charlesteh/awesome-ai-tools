@@ -201,6 +201,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) - Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, with instructions to paste into Claude, ChatGPT or Copilot. No sign-up.
 - [CorpusIQ](https://www.corpusiq.io/) - Hosted MCP server that connects 40+ business systems (Stripe, Shopify, QuickBooks, HubSpot, GA4, Klaviyo) to ChatGPT, Claude and Perplexity with read-only, source-cited answers
 - [QuatroChat](https://quatrochat.com) - AI chatbot for websites and online shops with live chat and human handoff
+- [ValuEdge](https://valuedge.app) - MCP fair value screening, dividends and portfolio tools, with a public free tier. Freemium.
 
 ## Property/Real Estate
 - [Property Listings AI](https://propertylistingsai.com/) - Create stunning property listings in seconds with AI
@@ -257,6 +258,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) - Answers questions about connected ad and analytics data, including how spend and acquisition costs differ by channel.
 - [Adspy](https://www.adspy.sh) - MCP server that lets Claude, ChatGPT, Claude Code or Codex research brands' public Meta and Google ads and organic TikTok, YouTube and Instagram posts, with counts and dates.
 - [AI Overview Scraper (Apify)](https://apify.com/johnvc/Google-AI-Overview-API) - Returns what Google's AI answers say for a query and which sources they cite, as structured JSON, for AI-visibility and SEO work.
+- [Rookzo](https://rookzo.com) - SEO, social and ads for Claude and ChatGPT, from weekly tasks and draft posts to live publishing and measurement. Freemium.
 
 ## Utilities
 - [BankStatementConverter](https://bankstmtconverter.com/) - Transform Bank Statements to Excel, CSV  
