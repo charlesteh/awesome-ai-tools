@@ -142,6 +142,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [CVFormatter](https://cvformatter.co/) - Streamline resume formatting effortlessly for headhunters  
 - [CookLLM](https://cookllm.com/en/jobs/match) - An AI job matcher that emails you new roles that fit
 - [KI-Lebenslauf](https://ki-lebenslauf.de) - Drafts a German job application from an existing CV, with each sentence linked to the place in the CV it is based on; first application free, then one-time payment.
+- [OpeningsFirst](https://openingsfirst.com/) - Job search in ChatGPT and Claude: reads 150,000+ company career pages daily for new US and India jobs, sends alerts, and prepares the resume and answers for a job you pick. One full application free, then a membership.
 
 ## Travel/Itinerary Planning
 - [Let's Trip](https://letstrip.ai/) - Crafting personalized travel itineraries
